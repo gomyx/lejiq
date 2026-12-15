@@ -1,0 +1,4 @@
+[project]
+name = "lejiq"
+version = "0.1.0"
+description = "lejiq - ring winding for geographic coordinates, in Python"
